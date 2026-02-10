@@ -1,5 +1,9 @@
 # Development Log
 
+## 2026-02-10
+
+- feat: purchase list generation from reorder points
+
 ## 2026-02-05
 
 - feat: occupancy-by-slot reporting for the host stand

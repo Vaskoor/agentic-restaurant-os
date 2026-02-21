@@ -1,5 +1,9 @@
 # Development Log
 
+## 2026-02-21
+
+- feat: channel mix and peak-window analytics
+
 ## 2026-02-15
 
 - feat: shift overlap detection

@@ -1,5 +1,9 @@
 # Development Log
 
+## 2026-03-14
+
+- fix: reservation sweep no longer no-shows future holds
+
 ## 2026-02-21
 
 - feat: channel mix and peak-window analytics

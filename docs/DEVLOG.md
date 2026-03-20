@@ -1,5 +1,9 @@
 # Development Log
 
+## 2026-03-20
+
+- fix: inventory shortage list dedupes
+
 ## 2026-03-14
 
 - fix: reservation sweep no longer no-shows future holds

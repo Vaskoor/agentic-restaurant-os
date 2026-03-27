@@ -1,5 +1,9 @@
 # Development Log
 
+## 2026-03-27
+
+- feat: kitchen stock check tool
+
 ## 2026-03-20
 
 - fix: inventory shortage list dedupes

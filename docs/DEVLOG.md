@@ -1,5 +1,9 @@
 # Development Log
 
+## 2026-04-03
+
+- fix: avgTicket rounds to cents
+
 ## 2026-03-27
 
 - feat: kitchen stock check tool

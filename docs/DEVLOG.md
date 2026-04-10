@@ -1,5 +1,9 @@
 # Development Log
 
+## 2026-04-10
+
+- feat: availability tool lists open slots per party size
+
 ## 2026-04-03
 
 - fix: avgTicket rounds to cents

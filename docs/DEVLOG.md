@@ -1,5 +1,9 @@
 # Development Log
 
+## 2026-04-17
+
+- fix: weekly hours window is Monday-anchored
+
 ## 2026-04-10
 
 - feat: availability tool lists open slots per party size

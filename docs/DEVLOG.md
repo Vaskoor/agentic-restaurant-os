@@ -1,5 +1,9 @@
 # Development Log
 
+## 2026-04-24
+
+- feat: reservation notes surface on the host display
+
 ## 2026-04-17
 
 - fix: weekly hours window is Monday-anchored

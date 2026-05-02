@@ -1,5 +1,9 @@
 # Development Log
 
+## 2026-05-02
+
+- docs: README running and typecheck sections
+
 ## 2026-04-24
 
 - feat: reservation notes surface on the host display

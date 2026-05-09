@@ -1,5 +1,9 @@
 # Development Log
 
+## 2026-05-09
+
+- fix: occupancy skips cancelled reservations
+
 ## 2026-05-02
 
 - docs: README running and typecheck sections

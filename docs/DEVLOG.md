@@ -1,5 +1,9 @@
 # Development Log
 
+## 2026-05-16
+
+- chore: module docs comments tightened
+
 ## 2026-05-09
 
 - fix: occupancy skips cancelled reservations

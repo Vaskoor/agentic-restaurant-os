@@ -1,5 +1,9 @@
 # Development Log
 
+## 2026-05-23
+
+- docs: changelog finalized for the operations release
+
 ## 2026-05-16
 
 - chore: module docs comments tightened
